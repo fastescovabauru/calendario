@@ -75,7 +75,7 @@ details.day[open]>summary{border-bottom:1px solid var(--line)}
 .badges{margin-bottom:4px}
 p.leg{font-size:.78rem;color:var(--ink-soft);margin:-6px 0 16px}p.leg .dt{margin:0 4px 0 8px}p.leg .dt:first-child{margin-left:0}
 
-/* ===== novembro ===== */
+/* ===== mes-extra ===== */
 .box.tr{background:#DCE8D6;color:#1d3320}
 .box.ar{background:var(--cream-3);color:var(--ink);border:1px dashed var(--ink-soft)}
 .b-ok{background:var(--good);color:#fff}
